@@ -1,4 +1,4 @@
-# ML Algorithms KNN,RANDOMFOREST,DESICON TREE
+# ML Algorithms : KNN,RANDOMFOREST,DESICON TREE
 
 ## Topics Covered
 
